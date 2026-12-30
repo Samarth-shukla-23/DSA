@@ -4,10 +4,6 @@ class Solution(object):
         :type matrix: List[List[int]]
         :rtype: List[int]
         """
-       
-
-class Solution(object):
-    def spiralOrder(self, matrix):
         if not matrix or not matrix[0]:
             return []
 
