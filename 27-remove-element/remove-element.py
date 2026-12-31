@@ -5,13 +5,16 @@ class Solution(object):
         :type val: int
         :rtype: int
         """
-        res=[]
-        for i in nums:
-            if i == val:
+        i,j=0,0
+        while (i<len(nums)):
+            if nums[i]==val:
+                i=i+1
                 continue
             else:
-                res.append(i)
-        k = len(res)
-        nums[:]= res
-        return k
+                nums[i],nums[j]=nums[j],nums[i]
+                i=i+1
+                j=j+1
+                
+        return j
+
 
